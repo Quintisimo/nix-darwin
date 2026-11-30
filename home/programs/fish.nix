@@ -33,6 +33,7 @@
       ls = "eza -la";
       cat = "bat";
       secret = "openssl rand -hex 32";
+      nixup = "git pull && sudo darwin-rebuild switch --flake .#${osConfig.name}";
     };
     plugins = [
       {

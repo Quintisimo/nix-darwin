@@ -11,6 +11,10 @@
   ];
 
   options = {
+    name = lib.mkOption {
+      type = lib.types.str;
+      description = "The name of the system.";
+    };
     username = lib.mkOption {
       type = lib.types.str;
       description = "The username of the primary user on this system.";

@@ -58,6 +58,7 @@
     let
       darwinConfig =
         {
+          name,
           username,
           email,
           isWork,
@@ -69,6 +70,7 @@
           modules = [
             ./config.nix
             {
+              name = name;
               username = username;
               home = home;
               isWork = isWork;
@@ -140,20 +142,36 @@
       # $ darwin-rebuild build --flake .#personal
       darwinConfigurations."personal" =
         let
+          name = "personal";
+          isWork = false;
           username = "quintisimo";
           email = "quintuscardozo13@gmail.com";
-          isWork = false;
         in
-        darwinConfig { inherit username email isWork; };
+        darwinConfig {
+          inherit
+            name
+            isWork
+            username
+            email
+            ;
+        };
 
       # Build darwin flake using:
       # $ darwin-rebuild build --flake .#work
       darwinConfigurations."work" =
         let
+          name = "work";
+          isWork = true;
           username = "qcardozo";
           email = "qcardozo@getlegaltech.com";
-          isWork = true;
         in
-        darwinConfig { inherit username email isWork; };
+        darwinConfig {
+          inherit
+            name
+            isWork
+            username
+            email
+            ;
+        };
     };
 }
