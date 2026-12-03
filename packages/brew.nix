@@ -8,6 +8,7 @@
         "discord"
         "linear"
         "tablepro"
+        "azure-cli"
       ];
       personalCasks = [
         "helium-browser"
@@ -18,7 +19,6 @@
       ];
       workBrews = [
         "unixodbc"
-        "azure-cli"
       ];
       workExtraConfig = ''
         module Utils
