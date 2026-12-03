@@ -56,6 +56,7 @@
           undo = "reset --soft HEAD~1";
           update = "rebase origin/main";
           force-push = "push --force-with-lease";
+          fixup = "!sh -c 'git add . && git commit --fixup=$1 && git rebase --autosquash origin/main'";
           amend = "!sh -c 'git add . && git commit --amend --no-edit'";
           amend-and-push = "!sh -c 'git amend && git force-push'";
         };

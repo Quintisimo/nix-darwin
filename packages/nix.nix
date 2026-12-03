@@ -34,7 +34,6 @@ in
     pkgs.delta
     pkgs.nil
     pkgs.nixd
-    pkgs.git-absorb
   ]
   ++ (if config.isWork then workPkgs else personalPkgs);
 
