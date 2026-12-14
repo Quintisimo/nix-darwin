@@ -57,11 +57,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796531898,
-        "narHash": "sha256-qbubcicmDsxsUVthUv5WFdfAdWdFfyQmlPjSkFQ4MZs=",
+        "lastModified": 1797138132,
+        "narHash": "sha256-Pxvay1c8AFqkWxksNkV3MF1vt8HlNSbP+hqBeVnub4U=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "f06f91ad43ac40f9919a32d671feff3777260870",
+        "rev": "e07373d2912055ee814b53067971ab098ac153d6",
         "type": "github"
       },
       "original": {
@@ -73,11 +73,11 @@
     "homebrew-cask": {
       "flake": false,
       "locked": {
-        "lastModified": 1796598126,
-        "narHash": "sha256-ZgoUFogjnWcXTzlb81HHKEpqGq1oC0hlSag0tGCFTzM=",
+        "lastModified": 1797213309,
+        "narHash": "sha256-DW12pdBznpqZ4h0YoaI1jw+OthbEPkJ+bNMgA/NROZI=",
         "owner": "homebrew",
         "repo": "homebrew-cask",
-        "rev": "5caee7ecd3fc5e4aa02027f34b46b7e6651d6251",
+        "rev": "b598885fb19ecaf8106eafc361d6d0b3f4c6c284",
         "type": "github"
       },
       "original": {
@@ -89,11 +89,11 @@
     "homebrew-core": {
       "flake": false,
       "locked": {
-        "lastModified": 1796605229,
-        "narHash": "sha256-5YMxM6IJtOUyRsP3khOVxnI8AwcmJse0zscJBm82G4w=",
+        "lastModified": 1797213396,
+        "narHash": "sha256-Dj5xNTFL+RqTDc0nAMeMLcgEvIIKmU01wTnQEllEETk=",
         "owner": "homebrew",
         "repo": "homebrew-core",
-        "rev": "4d85d728501524bfa0eaf9a3fb3e76e90c8085a6",
+        "rev": "ecc942949abd50d7deadd7cce2e43bc03bccb2b4",
         "type": "github"
       },
       "original": {
@@ -121,11 +121,11 @@
     "homebrew-vjeantet": {
       "flake": false,
       "locked": {
-        "lastModified": 1796510363,
-        "narHash": "sha256-tk/yZefs9SH5WyzigiC446olDLcq7/QhtEcEkVUeXYY=",
+        "lastModified": 1797170115,
+        "narHash": "sha256-iQEZ6gkV4Ni5RnxGjnoLmT9PWXSEo82q8n6VQO2ckP8=",
         "owner": "vjeantet",
         "repo": "homebrew-tap",
-        "rev": "501063756aeae18714bd0ee59ffe0b6826b446a7",
+        "rev": "7c6f9ae0a0e87f995eb18b76307a59b86669607f",
         "type": "github"
       },
       "original": {
@@ -137,11 +137,11 @@
     "macos-gitignore": {
       "flake": false,
       "locked": {
-        "lastModified": 1796420994,
-        "narHash": "sha256-Brevg7Pvi1Rk5HIIVK78YRe7bFSDGsQBp4gIcYuP90k=",
+        "lastModified": 1797024032,
+        "narHash": "sha256-dB8Tuwh1Jw001AKXYhV81IHV2jIK8brpNazR6JU9RBY=",
         "owner": "github",
         "repo": "gitignore",
-        "rev": "34e7fdd2349595fbbdfa2fb4958a1bd2fb0d9303",
+        "rev": "2dd7806f98e9d52e8568c52afe126c0721f38dcf",
         "type": "github"
       },
       "original": {
@@ -157,11 +157,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796591634,
-        "narHash": "sha256-IZQXVfDEH3uBVS77qbAltNd0Fjx832dkcCbbWFV4M3w=",
+        "lastModified": 1797128794,
+        "narHash": "sha256-amLPYDVKrfowdE02xQ+YUFSn2QRn4NUXAwZWQIaOyL4=",
         "owner": "nix-darwin",
         "repo": "nix-darwin",
-        "rev": "47d60cdb05938286ffaa99a5a8bdb88fff23b983",
+        "rev": "0f13334274c6c670d300fbe7d1fef7d806e43465",
         "type": "github"
       },
       "original": {
@@ -207,11 +207,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1796122893,
-        "narHash": "sha256-yWdn0ZJynCd2MH6Phnh4CBRNBgvkEQt07eGAvPh0yQ8=",
+        "lastModified": 1797024251,
+        "narHash": "sha256-9VCZAHS3oQT7vzDKhjNkBHUmtvBx/83xRaDsR0+qYyc=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "0239e8531fa85b5e6c75eb4bac462c20a9aae230",
+        "rev": "5845f98838c97f955775009bea141c8e442b692c",
         "type": "github"
       },
       "original": {
@@ -224,11 +224,11 @@
     "ponytail": {
       "flake": false,
       "locked": {
-        "lastModified": 1795314718,
-        "narHash": "sha256-5m6JW3U6EMYUg4YVLh7nRRTWGY3shrFQ0wK0bediVFc=",
+        "lastModified": 1797137919,
+        "narHash": "sha256-W8ZTj0LUwS7uv8r2GUtgIO2d1Hiy4k73jCicv8aNMQE=",
         "owner": "DietrichGebert",
         "repo": "ponytail",
-        "rev": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
+        "rev": "5cc61361772831d090f2f4c37129580d3be692ff",
         "type": "github"
       },
       "original": {
