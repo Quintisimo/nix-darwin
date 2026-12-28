@@ -73,11 +73,11 @@
     "homebrew-cask": {
       "flake": false,
       "locked": {
-        "lastModified": 1798424301,
-        "narHash": "sha256-7JTjkQZX0Iitm2NG5dfl+V1Bf+uDLdMEH9N11yCa5yw=",
+        "lastModified": 1798424495,
+        "narHash": "sha256-TjjeIWBy3Q3uEl4ooDvgeXYOGaMwlim3/wu9+Ehreso=",
         "owner": "homebrew",
         "repo": "homebrew-cask",
-        "rev": "aead10173757c6678ef79616fdd461580bec3759",
+        "rev": "140ac2b12ea181427d80857bdda55c5116ef3648",
         "type": "github"
       },
       "original": {
